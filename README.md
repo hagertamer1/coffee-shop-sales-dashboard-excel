@@ -2,7 +2,7 @@
 
 Comprehensive Excel analysis of coffee shop transactions (Jan-Jun 2023) to analyze revenue trends, peak hours, and product performance.
 
-![Dashboard](dashboard.png)
+![Dashboard](dashboard2.png)
 
 ## Overview
 A data analysis project on coffee shop sales across three store locations. The goal was to identify sales trends, evaluate product performance, analyze peak operating hours, and build an interactive Excel dashboard for data-driven decisions.
